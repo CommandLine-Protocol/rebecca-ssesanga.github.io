@@ -1,0 +1,26 @@
+{
+  "title": "Who Is Accountable When AI Gets It Wrong?",
+  "category": "AI Governance in Practice",
+  "seriesLabel": "Episode 01",
+  "date": "",
+  "summary": "A hiring example that makes the relationship between automated decisions and accountability tangible.",
+  "sections": [
+    {
+      "heading": "The scenario",
+      "body": "An AI-enabled hiring system screens out a candidate. Who is accountable for the decision: the developer, the employer, the system operator, or some combination of them?"
+    },
+    {
+      "heading": "The governance lesson",
+      "body": "AI systems do not remove the responsibility of the people and organisations that design, select, deploy and oversee them. Clear roles, human oversight, documentation and routes to challenge decisions are important practical safeguards."
+    }
+  ],
+  "body": "",
+  "cover": "",
+  "coverAlt": "",
+  "videoUrl": "https://www.youtube.com/watch?v=Ky1OPGKdZRA",
+  "link": "https://www.linkedin.com/in/rebecca-ssesanga-042935187/",
+  "linkLabel": "Follow on LinkedIn",
+  "attachment": "",
+  "attachmentLabel": "",
+  "order": 1
+}

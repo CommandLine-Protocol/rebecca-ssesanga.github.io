@@ -1,0 +1,70 @@
+REBECCA SSESANGA — CONTENT MANAGEMENT UPGRADE
+============================================
+
+This is an incremental update for your live GitHub Pages personal
+website. It keeps your existing design, photographs, fonts, package
+files, and GitHub Actions deployment workflow. It does NOT need a
+new repository. The included content was migrated from the last website
+version prepared here. Back up your live repository first and review
+any edits you made after that version before replacing matching files.
+
+ONE-TIME SETUP (USE GITHUB ON YOUR LAPTOP)
+
+1. Extract this ZIP. Open the UPLOAD_TO_GITHUB folder.
+2. Open your existing repository:
+   https://github.com/rebecca-ssesanga/rebecca-ssesanga.github.io
+3. On the Code tab, click Add file > Upload files. Drag the CONTENTS
+   of UPLOAD_TO_GITHUB into the upload area (not the enclosing folder).
+   The visible items should be src, content, public,
+   pages-cms-config.yml, and README.md. Matching source files are
+   intentionally updated; other files are not deleted. Leave existing
+   public/assets and .github/workflows/deploy.yml in place. To review
+   changes before deployment, commit to a new branch and merge the
+   pull request after you have reviewed it.
+4. Commit to main (or merge your reviewed branch into main).
+5. Back on the Code tab, open pages-cms-config.yml at the repository
+   root. Click the pencil to edit, and change the filename to:
+      .pages.yml
+   Keep its contents unchanged. Commit the rename.
+   This visible-filename workaround avoids the hidden-file upload
+   problem you experienced with .github.
+6. Under Actions, confirm Deploy website to GitHub Pages completes
+   with a green check. Your website address remains:
+   https://rebecca-ssesanga.github.io/
+
+CONNECT THE EDITOR
+
+7. Open https://app.pagescms.org and sign in with GitHub.
+8. If prompted, authorize/install the Pages CMS GitHub App for ONLY
+   your personal website repository (select only that repository).
+   Review the permissions before granting them. Do not share passwords
+   or access tokens.
+9. Select rebecca-ssesanga/rebecca-ssesanga.github.io, branch main.
+   The editor should show Articles, videos & updates; Biography and
+   links; and the Portfolio group.
+10. To create a post, open Articles, videos & updates, choose New,
+    enter its title, category, date, summary, optional cover photo
+    and photo description, article paragraphs, optional sections,
+    YouTube/external URL and/or PDF. Save.
+11. The Save action commits to GitHub, which triggers your existing
+    workflow. Check Actions and then your public website.
+
+ONGOING USE
+
+- Bookmark https://app.pagescms.org/github/rebecca-ssesanga/rebecca-ssesanga.github.io
+  or select Manage content in the upgraded site's footer.
+- The three AI Governance in Practice videos are already present.
+- The profile form has a YouTube channel/playlist URL field. It is
+  blank until you enter your verified URL.
+- Read a published article by clicking its title, then copy the
+  address bar URL for sharing. Each post has a shareable hash link.
+- Only add public-approved images, documents, and text. Your GitHub
+  repository is public, so a saved file is public; keep private drafts
+  out of GitHub. Unsaved editor drafts stay in your browser.
+- Site structure and styling are still managed in React/CSS.
+- If a deployment fails, inspect the Actions build log. You can
+  revert the commit through GitHub or restore the previous version.
+
+Official documentation:
+https://pagescms.org/docs/quick-start/
+https://pagescms.org/docs/how-it-works/
