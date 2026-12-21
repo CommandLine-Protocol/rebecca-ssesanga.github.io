@@ -310,3 +310,19 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:760px){.creative-visual{background-position:right center}.creative-center{padding:18px}.creative-center>span{font-size:clamp(23px,6.5vw,34px)}.creative-center>small{font-size:clamp(14px,3.7vw,18px)}}
 
 .insight-actions{display:flex;flex-direction:column;align-items:flex-end;gap:7px;white-space:nowrap}.insight-action:hover,.insight-secondary:hover{text-decoration:underline}.insight-secondary{background:none;border:0;padding:0;color:var(--muted);font-size:13px;font-weight:700}.insight-row:focus-within h3{color:var(--accent)}@media(max-width:760px){.insight-actions{grid-column:2;align-items:flex-start;flex-direction:row;flex-wrap:wrap;gap:14px}}
+
+/* Content-management additions — retain the existing portfolio palette. */
+.profile-role{white-space:pre-line}
+.insight-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.insight-filters button{border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--surface);padding:7px 15px;font-size:14px}
+.insight-filters button:hover,.insight-filters button.selected{background:var(--soft-gradient);color:var(--text);border-color:var(--purple)}
+.insight-thumbnail{width:48px;height:48px;border-radius:7px;object-fit:cover}
+.insight-date{display:inline-block;color:var(--muted);font-size:13px;margin-inline-start:9px}
+.insight-row h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.post-cover{width:100%;max-height:460px;object-fit:contain;border-radius:8px;display:block;background:var(--tint);margin:20px 0}
+.post-body p,.cms-paragraph{white-space:pre-wrap;overflow-wrap:anywhere}
+.post-body p+p{margin-top:15px}
+.post-links,.footer-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.post-links{margin-top:20px}
+.post-links .primary-btn{margin:0}
+@media(max-width:760px){.insight-thumbnail{width:39px;height:39px}.insight-date{margin-inline-start:0;display:block}.post-links .primary-btn,.post-links .secondary-btn{width:100%;justify-content:center}}

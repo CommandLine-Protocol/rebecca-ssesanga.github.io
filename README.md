@@ -41,26 +41,35 @@ See:
 - https://docs.github.com/en/pages/quickstart
 - https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-## Update your content
+## Manage content with Pages CMS
 
-- `src/data.ts`: projects, research, governance work, education, experience, external profile links and Nalybecks Hairstyles venture concepts.
-- `src/main.tsx`: page layout, biography, creative venture description, navigation, résumé and contact section.
-- `src/styles.css`: colours, typography, layouts and light/dark mode.
-- `index.html`: SEO page title, description, favicon and social preview metadata.
-- `public/assets/`: images (when supplied), fonts and any downloadable documents.
-- `.github/workflows/deploy.yml`: GitHub Pages deployment.
+[Open the content editor](https://app.pagescms.org/github/rebecca-ssesanga/rebecca-ssesanga.github.io).
 
-## Before public launch
+Pages CMS is a hosted GitHub-native editor. Your content, images, and files remain in this GitHub repository. The setup is defined by the root `.pages.yml`. To activate it:
 
-- Review all biography, research and professional details.
-- Replace the introductory monogram with an approved personal portrait if desired.
-- Add your preferred professional CV PDF or retain the printable web résumé.
-- Add only your own or properly licensed hair artistry images and project screenshots, clearly identifying conceptual work.
-- Verify social links and repository links. The virtual try-on uses its existing repository name.
-- Add specific publication and video URLs when confirmed. The current insights are short topic overviews rather than embedded published videos.
-- AFRI-RISK is described as ongoing collaborative research. No completed fellowship certificate or final paper is implied.
-- Nalybecks Hairstyles is an established mobile natural hair salon founded in August 2016, with active client services paused since 2023. The available Nalybecks Afrofuturistic AI prototype and future creative/technology plans are distinguished from current capabilities.
-- No public email address or backend contact form is included. Contact links currently use professional and creative social profiles.
-- The résumé contains your former academic name; confirm that you wish it to appear on the public site before deployment.
+1. Make sure the CMS upgrade files are committed to `main`. If you uploaded the upgrade through the browser, rename `pages-cms-config.yml` to `.pages.yml` at the repository root using GitHub’s pencil/edit control; commit the rename.
+2. Visit https://app.pagescms.org and sign in with GitHub.
+3. Install/authorize the Pages CMS GitHub App for **only** the `rebecca-ssesanga/rebecca-ssesanga.github.io` repository.
+4. Select the repository and the `main` branch. The configured editor sections will appear.
+5. Save an edit. Under the repository's Actions tab, verify that the existing deployment workflow completes successfully. The public site updates automatically when the build finishes.
+
+### Publishing a new item
+
+- Choose **Articles, videos & updates** and add a new entry.
+- Choose a category: AI Governance in Practice, Articles & Insights, Research & Publications, Project Updates, or Nalybecks Hairstyles.
+- Provide a title, short summary, date (if known), optional cover photo and its accessibility description, article paragraphs, optional sections, YouTube URL and/or external link, or a PDF document.
+- Save to publish. Each save on main commits to GitHub. Do not save confidential information or publish unpublished research without permission. Unsaved editor drafts are local to your browser. A public GitHub repository is not a private drafts folder.
+- Your content appears in **Insights & updates**, and each article title opens a shareable detail view. Copy its URL from the browser address bar for social media.
+- In **Biography and links**, add a YouTube channel or playlist address; the public site will display the link only when configured.
+
+### What you can edit
+
+- Biography, portrait, professional links, interests, selected training, Nalybecks Hairstyles introduction, milestones and prototype, résumé summary and highlights.
+- Research, governance projects, technical work, experience, education (graduation year), and Nalybecks Hairstyles creative direction.
+- Posts including articles, videos, research outputs and updates; uploaded images and public PDFs.
+
+The previous three AI Governance in Practice episodes are already migrated. The existing portraits, project details, brand styling and deployment workflow are preserved. Content can also be edited in the repository under `content/`. Posts use one JSON file per item; the site imports these at build time. CSS and structural layout changes remain in `src/`. The owner controls GitHub and must approve the external Pages CMS installation themselves; do not share passwords, OAuth tokens or GitHub personal access tokens.
+
+For more help: https://pagescms.org/docs/quick-start/ and https://pagescms.org/docs/how-it-works/.
 
 The included DM Sans and Playfair Display fonts are licensed under their respective SIL Open Font License files in `public/assets/fonts`.
